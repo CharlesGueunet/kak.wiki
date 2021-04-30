@@ -1,0 +1,1 @@
+![](http://charles.gueu.net/doc/vim/dilbert.png)
